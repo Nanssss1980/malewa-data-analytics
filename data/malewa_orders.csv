@@ -1,0 +1,181 @@
+order_id,order_date,event_type,event_name,region,city,n_guests,amount_chf,client_id
+ORD0033,2024-01-03,Événement privé,,Vaud,Montreux,64,937.05,CLI0048
+ORD0157,2024-01-27,Livraison,,Vaud,Vevey,8,213.19,CLI0007
+ORD0012,2024-02-02,Livraison,,Genève,Meyrin,3,202.76,CLI0144
+ORD0020,2024-02-25,Livraison,,Vaud,Vevey,2,140.94,CLI0022
+ORD0100,2024-02-27,Événement privé,,Vaud,Nyon,62,907.63,CLI0111
+ORD0177,2024-02-28,Mariage traditionnel,,Genève,Lancy,94,4223.06,CLI0071
+ORD0134,2024-03-02,Livraison,,Vaud,Montreux,2,276.54,CLI0114
+ORD0146,2024-03-13,Événement privé,,Vaud,Vevey,64,1593.45,CLI0131
+ORD0159,2024-03-24,Livraison,,Genève,Lancy,5,108.95,CLI0152
+ORD0112,2024-03-25,Livraison,,Genève,Genève,11,142.21,CLI0085
+ORD0039,2024-03-27,Mariage traditionnel,,Genève,Lancy,119,7023.83,CLI0064
+ORD0174,2024-04-03,Livraison,,Genève,Genève,3,166.0,CLI0030
+ORD0055,2024-04-04,Festival,Marché du Monde Lausanne,Vaud,Lausanne,505,2177.5,CLI0039
+ORD0083,2024-04-04,Livraison,,Genève,Lancy,4,103.52,CLI0096
+ORD0114,2024-04-14,Festival,Festival des Cultures Genève,Genève,Genève,399,2497.64,CLI0112
+ORD0153,2024-04-15,Mariage traditionnel,,Genève,Carouge,103,6256.11,CLI0095
+ORD0059,2024-04-21,Événement privé,,Vaud,Montreux,66,1428.6,CLI0161
+ORD0166,2024-04-22,Livraison,,Genève,Meyrin,6,114.57,CLI0004
+ORD0105,2024-04-28,Mariage traditionnel,,Vaud,Lausanne,137,5932.85,CLI0090
+ORD0160,2024-05-04,Mariage traditionnel,,Vaud,Nyon,197,5450.71,CLI0077
+ORD0024,2024-05-05,Mariage traditionnel,,Genève,Carouge,122,3133.74,CLI0095
+ORD0126,2024-05-06,Événement privé,,Genève,Genève,64,1016.66,CLI0174
+ORD0116,2024-05-07,Livraison,,Genève,Meyrin,2,145.11,CLI0102
+ORD0001,2024-05-16,Livraison,,Genève,Carouge,6,173.43,CLI0053
+ORD0006,2024-05-19,Événement privé,,Vaud,Morges,42,1321.99,CLI0105
+ORD0180,2024-05-21,Mariage traditionnel,,Vaud,Nyon,88,7046.27,CLI0096
+ORD0102,2024-06-04,Événement privé,,Vaud,Yverdon-les-Bains,42,1759.81,CLI0064
+ORD0101,2024-06-05,Événement privé,,Vaud,Morges,50,1793.83,CLI0127
+ORD0162,2024-06-05,Festival,Festival des Cultures Genève,Genève,Genève,273,2402.86,CLI0043
+ORD0034,2024-06-17,Événement privé,,Genève,Genève,49,1420.78,CLI0128
+ORD0111,2024-06-24,Événement privé,,Vaud,Morges,18,1370.95,CLI0165
+ORD0098,2024-06-27,Livraison,,Vaud,Nyon,6,208.08,CLI0168
+ORD0005,2024-07-01,Événement privé,,Vaud,Vevey,30,1229.53,CLI0100
+ORD0158,2024-07-01,Événement privé,,Genève,Genève,68,1100.8,CLI0019
+ORD0122,2024-07-04,Événement privé,,Vaud,Morges,20,1226.45,CLI0072
+ORD0057,2024-07-08,Festival,Festival Cité Lausanne,Vaud,Lausanne,242,2502.82,CLI0104
+ORD0150,2024-07-10,Événement privé,,Genève,Lancy,67,1818.18,CLI0095
+ORD0137,2024-07-11,Mariage traditionnel,,Genève,Genève,165,6052.2,CLI0036
+ORD0045,2024-07-12,Livraison,,Vaud,Morges,6,158.57,CLI0005
+ORD0155,2024-07-12,Festival,Marché du Monde Lausanne,Vaud,Lausanne,164,2082.41,CLI0094
+ORD0120,2024-07-13,Festival,Vevey Street Food Festival,Vaud,Vevey,357,1951.18,CLI0056
+ORD0164,2024-07-17,Festival,Geneva Street Food Festival,Genève,Genève,172,2870.84,CLI0033
+ORD0027,2024-07-20,Festival,Marché du Monde Lausanne,Vaud,Lausanne,459,2589.19,CLI0166
+ORD0113,2024-07-20,Mariage traditionnel,,Vaud,Montreux,211,3969.83,CLI0020
+ORD0064,2024-07-22,Festival,Geneva Street Food Festival,Genève,Genève,531,2971.49,CLI0074
+ORD0099,2024-07-22,Événement privé,,Vaud,Vevey,45,1446.0,CLI0124
+ORD0040,2024-07-23,Livraison,,Vaud,Yverdon-les-Bains,8,142.44,CLI0133
+ORD0176,2024-07-23,Événement privé,,Vaud,Yverdon-les-Bains,43,1259.57,CLI0006
+ORD0088,2024-08-01,Mariage traditionnel,,Vaud,Montreux,140,6055.71,CLI0097
+ORD0073,2024-08-03,Événement privé,,Genève,Genève,22,1109.09,CLI0162
+ORD0054,2024-08-08,Livraison,,Genève,Meyrin,12,291.03,CLI0064
+ORD0084,2024-08-20,Festival,Festival Cité Lausanne,Vaud,Lausanne,274,2683.75,CLI0030
+ORD0107,2024-08-20,Livraison,,Genève,Meyrin,5,80.08,CLI0120
+ORD0063,2024-08-23,Mariage traditionnel,,Vaud,Yverdon-les-Bains,82,4669.18,CLI0040
+ORD0029,2024-08-25,Mariage traditionnel,,Genève,Lancy,193,5057.44,CLI0007
+ORD0080,2024-08-27,Festival,Vevey Street Food Festival,Vaud,Vevey,293,3063.58,CLI0007
+ORD0167,2024-08-27,Événement privé,,Genève,Lancy,45,1862.9,CLI0075
+ORD0115,2024-09-02,Événement privé,,Vaud,Morges,28,831.7,CLI0126
+ORD0108,2024-09-10,Mariage traditionnel,,Genève,Meyrin,116,2331.52,CLI0088
+ORD0032,2024-09-11,Festival,Festival des Cultures Genève,Genève,Genève,355,1949.04,CLI0148
+ORD0091,2024-09-15,Événement privé,,Vaud,Morges,65,806.15,CLI0134
+ORD0127,2024-09-15,Événement privé,,Genève,Lancy,51,1440.99,CLI0115
+ORD0079,2024-09-18,Mariage traditionnel,,Vaud,Yverdon-les-Bains,186,5781.62,CLI0142
+ORD0128,2024-09-20,Livraison,,Vaud,Yverdon-les-Bains,8,149.39,CLI0133
+ORD0092,2024-09-22,Festival,Vevey Street Food Festival,Vaud,Vevey,165,2444.27,CLI0044
+ORD0026,2024-09-23,Livraison,,Vaud,Montreux,8,175.06,CLI0133
+ORD0142,2024-09-27,Livraison,,Genève,Genève,7,194.83,CLI0070
+ORD0052,2024-09-28,Événement privé,,Vaud,Yverdon-les-Bains,39,1628.73,CLI0145
+ORD0076,2024-10-08,Festival,Geneva Street Food Festival,Genève,Genève,304,2967.87,CLI0170
+ORD0154,2024-10-08,Festival,Vevey Street Food Festival,Vaud,Vevey,362,3033.87,CLI0136
+ORD0038,2024-10-23,Mariage traditionnel,,Vaud,Morges,184,2496.13,CLI0129
+ORD0010,2024-10-25,Événement privé,,Vaud,Montreux,68,1861.8,CLI0058
+ORD0145,2024-10-27,Livraison,,Genève,Genève,10,197.22,CLI0059
+ORD0085,2024-11-07,Livraison,,Vaud,Morges,4,130.46,CLI0081
+ORD0069,2024-11-12,Livraison,,Vaud,Montreux,5,227.21,CLI0001
+ORD0097,2024-11-21,Mariage traditionnel,,Genève,Carouge,138,4782.31,CLI0163
+ORD0103,2024-11-24,Livraison,,Vaud,Montreux,6,188.25,CLI0122
+ORD0056,2024-12-02,Livraison,,Vaud,Lausanne,6,145.75,CLI0018
+ORD0017,2024-12-04,Livraison,,Vaud,Nyon,10,189.08,CLI0029
+ORD0041,2024-12-08,Mariage traditionnel,,Vaud,Vevey,210,4627.65,CLI0066
+ORD0165,2024-12-09,Mariage traditionnel,,Genève,Meyrin,168,6048.94,CLI0137
+ORD0139,2024-12-11,Événement privé,,Vaud,Yverdon-les-Bains,37,972.29,CLI0035
+ORD0170,2024-12-17,Mariage traditionnel,,Vaud,Morges,89,4919.11,CLI0061
+ORD0053,2024-12-21,Livraison,,Genève,Lancy,1,236.85,CLI0101
+ORD0009,2024-12-23,Événement privé,,Vaud,Vevey,32,1493.87,CLI0116
+ORD0169,2025-01-07,Événement privé,,Vaud,Vevey,35,1665.45,CLI0020
+ORD0047,2025-01-24,Événement privé,,Vaud,Nyon,57,1215.11,CLI0089
+ORD0117,2025-01-24,Livraison,,Vaud,Vevey,12,159.0,CLI0069
+ORD0077,2025-02-02,Livraison,,Genève,Meyrin,2,288.72,CLI0102
+ORD0023,2025-02-08,Événement privé,,Genève,Carouge,49,1245.47,CLI0080
+ORD0028,2025-02-08,Festival,Marché du Monde Lausanne,Vaud,Lausanne,494,3463.45,CLI0106
+ORD0050,2025-02-15,Livraison,,Vaud,Vevey,11,163.19,CLI0010
+ORD0104,2025-02-17,Événement privé,,Vaud,Yverdon-les-Bains,69,1287.42,CLI0143
+ORD0078,2025-02-18,Événement privé,,Vaud,Nyon,62,1202.99,CLI0036
+ORD0095,2025-02-20,Livraison,,Genève,Meyrin,10,159.1,CLI0024
+ORD0161,2025-02-27,Événement privé,,Genève,Genève,51,1399.43,CLI0017
+ORD0138,2025-03-04,Festival,Festival des Cultures Genève,Genève,Genève,520,1942.32,CLI0108
+ORD0129,2025-03-15,Festival,Festival des Cultures Genève,Genève,Genève,330,2370.04,CLI0153
+ORD0130,2025-03-15,Mariage traditionnel,,Vaud,Lausanne,153,4576.29,CLI0136
+ORD0110,2025-03-17,Mariage traditionnel,,Vaud,Nyon,120,4857.56,CLI0140
+ORD0124,2025-03-21,Mariage traditionnel,,Vaud,Morges,169,3868.23,CLI0091
+ORD0178,2025-03-21,Mariage traditionnel,,Vaud,Morges,120,6107.84,CLI0015
+ORD0131,2025-03-28,Mariage traditionnel,,Genève,Genève,209,5367.54,CLI0138
+ORD0008,2025-04-04,Livraison,,Genève,Meyrin,9,111.12,CLI0169
+ORD0021,2025-04-06,Mariage traditionnel,,Vaud,Vevey,195,2219.46,CLI0011
+ORD0066,2025-04-07,Événement privé,,Genève,Carouge,55,1396.41,CLI0052
+ORD0011,2025-04-08,Événement privé,,Vaud,Montreux,49,717.75,CLI0042
+ORD0068,2025-04-10,Mariage traditionnel,,Vaud,Nyon,113,3778.07,CLI0003
+ORD0172,2025-04-12,Festival,Marché du Monde Lausanne,Vaud,Lausanne,347,2604.36,CLI0036
+ORD0018,2025-04-17,Événement privé,,Vaud,Nyon,52,1139.82,CLI0031
+ORD0118,2025-04-18,Événement privé,,Genève,Meyrin,70,865.77,CLI0136
+ORD0144,2025-05-05,Festival,Festival des Cultures Genève,Genève,Genève,201,2802.75,CLI0084
+ORD0062,2025-05-13,Festival,Marché du Monde Lausanne,Vaud,Lausanne,442,1860.97,CLI0121
+ORD0058,2025-05-20,Mariage traditionnel,,Genève,Carouge,116,4992.99,CLI0002
+ORD0151,2025-05-20,Mariage traditionnel,,Vaud,Montreux,203,2969.14,CLI0062
+ORD0140,2025-05-21,Événement privé,,Genève,Lancy,60,955.49,CLI0110
+ORD0087,2025-06-05,Mariage traditionnel,,Genève,Meyrin,108,6095.6,CLI0054
+ORD0123,2025-06-10,Mariage traditionnel,,Genève,Carouge,123,4448.52,CLI0132
+ORD0132,2025-06-19,Livraison,,Vaud,Yverdon-les-Bains,8,242.96,CLI0156
+ORD0037,2025-06-23,Livraison,,Vaud,Lausanne,10,271.03,CLI0107
+ORD0125,2025-06-27,Mariage traditionnel,,Genève,Carouge,117,4062.24,CLI0100
+ORD0143,2025-07-01,Festival,Geneva Street Food Festival,Genève,Genève,324,3109.36,CLI0032
+ORD0035,2025-07-02,Événement privé,,Vaud,Montreux,46,1391.87,CLI0147
+ORD0135,2025-07-06,Livraison,,Vaud,Yverdon-les-Bains,8,166.96,CLI0144
+ORD0060,2025-07-10,Événement privé,,Genève,Carouge,37,869.04,CLI0147
+ORD0014,2025-07-11,Événement privé,,Vaud,Lausanne,70,1097.42,CLI0095
+ORD0096,2025-07-15,Festival,Vevey Street Food Festival,Vaud,Vevey,509,1556.72,CLI0116
+ORD0049,2025-07-19,Événement privé,,Vaud,Lausanne,43,1648.87,CLI0046
+ORD0136,2025-07-20,Livraison,,Vaud,Montreux,7,249.36,CLI0048
+ORD0074,2025-07-22,Événement privé,,Genève,Meyrin,67,1361.93,CLI0119
+ORD0163,2025-07-22,Festival,Festival des Cultures Genève,Genève,Genève,419,1459.89,CLI0048
+ORD0004,2025-07-25,Événement privé,,Vaud,Nyon,46,1410.92,CLI0098
+ORD0043,2025-07-26,Mariage traditionnel,,Vaud,Lausanne,156,4256.35,CLI0155
+ORD0015,2025-07-27,Événement privé,,Vaud,Nyon,55,869.44,CLI0130
+ORD0089,2025-08-01,Livraison,,Vaud,Lausanne,7,112.94,CLI0114
+ORD0171,2025-08-07,Festival,Marché du Monde Lausanne,Vaud,Lausanne,319,2852.4,CLI0173
+ORD0175,2025-08-11,Événement privé,,Vaud,Montreux,34,1423.55,CLI0128
+ORD0075,2025-08-12,Mariage traditionnel,,Vaud,Vevey,163,4913.17,CLI0036
+ORD0109,2025-08-13,Livraison,,Vaud,Yverdon-les-Bains,1,192.93,CLI0016
+ORD0148,2025-08-15,Festival,Marché du Monde Lausanne,Vaud,Lausanne,272,1855.14,CLI0021
+ORD0022,2025-08-16,Festival,Geneva Street Food Festival,Genève,Genève,294,1948.86,CLI0040
+ORD0003,2025-08-17,Événement privé,,Genève,Genève,41,1086.34,CLI0041
+ORD0090,2025-08-24,Événement privé,,Vaud,Nyon,47,1533.58,CLI0028
+ORD0013,2025-08-25,Mariage traditionnel,,Vaud,Lausanne,200,5231.09,CLI0007
+ORD0016,2025-09-05,Livraison,,Vaud,Morges,2,260.13,CLI0027
+ORD0147,2025-09-06,Événement privé,,Genève,Genève,58,1234.54,CLI0118
+ORD0081,2025-09-07,Livraison,,Vaud,Vevey,2,232.79,CLI0155
+ORD0086,2025-09-08,Festival,Vevey Street Food Festival,Vaud,Vevey,455,2687.3,CLI0146
+ORD0067,2025-09-10,Livraison,,Genève,Genève,12,185.38,CLI0125
+ORD0036,2025-09-25,Livraison,,Vaud,Montreux,5,181.31,CLI0051
+ORD0168,2025-09-26,Livraison,,Vaud,Yverdon-les-Bains,8,216.37,CLI0109
+ORD0042,2025-10-05,Événement privé,,Genève,Meyrin,69,1528.01,CLI0034
+ORD0141,2025-10-10,Festival,Festival Cité Lausanne,Vaud,Lausanne,566,2693.12,CLI0060
+ORD0002,2025-10-11,Mariage traditionnel,,Vaud,Morges,150,5680.8,CLI0014
+ORD0119,2025-10-14,Livraison,,Vaud,Lausanne,10,234.36,CLI0160
+ORD0025,2025-10-20,Mariage traditionnel,,Genève,Meyrin,199,4811.54,CLI0067
+ORD0121,2025-11-06,Festival,Vevey Street Food Festival,Vaud,Vevey,335,2775.49,CLI0068
+ORD0065,2025-11-10,Événement privé,,Genève,Carouge,37,1379.45,CLI0025
+ORD0071,2025-11-15,Événement privé,,Genève,Carouge,29,1509.15,CLI0096
+ORD0044,2025-11-19,Événement privé,,Genève,Lancy,43,1636.62,CLI0076
+ORD0048,2025-11-21,Livraison,,Genève,Lancy,3,266.85,CLI0151
+ORD0046,2025-11-23,Mariage traditionnel,,Vaud,Nyon,185,4050.4,CLI0117
+ORD0149,2025-11-26,Festival,Geneva Street Food Festival,Genève,Genève,442,2072.15,CLI0078
+ORD0106,2025-11-28,Événement privé,,Vaud,Morges,56,1384.62,CLI0123
+ORD0051,2025-12-03,Mariage traditionnel,,Vaud,Montreux,181,4468.62,CLI0158
+ORD0094,2025-12-03,Mariage traditionnel,,Genève,Meyrin,96,5344.69,CLI0081
+ORD0179,2025-12-05,Événement privé,,Genève,Lancy,19,784.67,CLI0055
+ORD0030,2025-12-06,Mariage traditionnel,,Genève,Lancy,205,5436.04,CLI0171
+ORD0019,2025-12-10,Événement privé,,Vaud,Lausanne,62,1381.48,CLI0086
+ORD0061,2025-12-10,Festival,Marché du Monde Lausanne,Vaud,Lausanne,383,2516.25,CLI0149
+ORD0082,2025-12-12,Livraison,,Vaud,Yverdon-les-Bains,7,155.87,CLI0144
+ORD0031,2025-12-16,Événement privé,,Vaud,Montreux,21,1160.93,CLI0072
+ORD0070,2025-12-16,Livraison,,Genève,Meyrin,6,211.01,CLI0020
+ORD0173,2025-12-16,Événement privé,,Genève,Meyrin,48,1727.65,CLI0094
+ORD0007,2025-12-18,Livraison,,Vaud,Yverdon-les-Bains,5,169.08,CLI0008
+ORD0152,2025-12-18,Événement privé,,Genève,Genève,63,1128.55,CLI0135
+ORD0133,2025-12-19,Livraison,,Genève,Meyrin,9,188.9,CLI0139
+ORD0072,2025-12-24,Événement privé,,Genève,Lancy,66,1820.9,CLI0063
+ORD0156,2025-12-27,Livraison,,Genève,Meyrin,3,219.26,CLI0144
+ORD0093,2025-12-28,Livraison,,Vaud,Yverdon-les-Bains,12,108.08,CLI0133

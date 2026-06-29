@@ -1,0 +1,176 @@
+client_id,client_name,client_type
+CLI0001,Mireille Tshibanda,particulier
+CLI0002,Sophie Bemba,particulier
+CLI0003,Marie-Claire Mwamba,particulier
+CLI0004,Carine Lutete,particulier
+CLI0005,Jonathan Kabongo,particulier
+CLI0006,Aurélien Rochat,particulier
+CLI0007,Grace Tshibanda,particulier
+CLI0008,Aline Nzuzi,particulier
+CLI0009,Marie-Claire Pittet,particulier
+CLI0010,Joseph Tshibanda,particulier
+CLI0011,Patrice Nzuzi,particulier
+CLI0012,Jonathan Rochat,particulier
+CLI0013,Marie-Claire Dubois,particulier
+CLI0014,Aurélien Kasongo,particulier
+CLI0015,Nadège Kalonji,particulier
+CLI0016,Fabrice Lukusa,particulier
+CLI0017,Sophie Mwamba,particulier
+CLI0018,Laure Lukusa,particulier
+CLI0019,Carine Kabongo,particulier
+CLI0020,Christian Ilunga,particulier
+CLI0021,Dieudonné Ngoyi,particulier
+CLI0022,Joseph Kasongo,particulier
+CLI0023,Grace Dubois,particulier
+CLI0024,Jonathan Ilunga,particulier
+CLI0025,Christian Kabongo,particulier
+CLI0026,Patrice Mbuyi,particulier
+CLI0027,Daniel Ngoyi,particulier
+CLI0028,Maxime Nzuzi,particulier
+CLI0029,Joëlle Mukendi,particulier
+CLI0030,Marie-Claire Mbuyi,particulier
+CLI0031,Aline Bemba,particulier
+CLI0032,Carine Favre,particulier
+CLI0033,Sophie Dubois,particulier
+CLI0034,Olivier Kalonji,particulier
+CLI0035,Olivier Ngoyi,particulier
+CLI0036,Laure Lutete,particulier
+CLI0037,Sophie Lutete,particulier
+CLI0038,Joëlle Currat,particulier
+CLI0039,Élodie Maillard,particulier
+CLI0040,Esther Kalonji,particulier
+CLI0041,David Favre,particulier
+CLI0042,Sophie Kasereka,particulier
+CLI0043,Patrice Bemba,particulier
+CLI0044,Patrick Mukendi,particulier
+CLI0045,Marie-Claire Mukendi,particulier
+CLI0046,Patrick Favre,particulier
+CLI0047,Sophie Kabongo,particulier
+CLI0048,Laure Bovet,particulier
+CLI0049,Patrick Nzuzi,particulier
+CLI0050,Thierry Favre,particulier
+CLI0051,David Mwamba,particulier
+CLI0052,Rachel Mwamba,particulier
+CLI0053,Esther Maillard,particulier
+CLI0054,Jonathan Kasongo,particulier
+CLI0055,Aurélien Favre,particulier
+CLI0056,Olivier Bemba,particulier
+CLI0057,Sandrine Pittet,particulier
+CLI0058,Thierry Kabongo,particulier
+CLI0059,Pascaline Ilunga,particulier
+CLI0060,Patricia Kasereka,particulier
+CLI0061,Élodie Lutete,particulier
+CLI0062,Fabrice Currat,particulier
+CLI0063,Joëlle Favre,particulier
+CLI0064,Christian Currat,particulier
+CLI0065,David Pittet,particulier
+CLI0066,Rachel Maillard,particulier
+CLI0067,Nadège Lutete,particulier
+CLI0068,Mireille Lutete,particulier
+CLI0069,Junior Ilunga,particulier
+CLI0070,Émilie Rochat,particulier
+CLI0071,Élodie Dubois,particulier
+CLI0072,Nadège Kasongo,particulier
+CLI0073,Cédric Kalonji,particulier
+CLI0074,Cédric Ilunga,particulier
+CLI0075,Noëlla Kasereka,particulier
+CLI0076,Cédric Currat,particulier
+CLI0077,Vanessa Mwamba,particulier
+CLI0078,Jonathan Pittet,particulier
+CLI0079,Nadège Currat,particulier
+CLI0080,Patrick Berthoud,particulier
+CLI0081,Bénédicte Ilunga,particulier
+CLI0082,Olivier Mbuyi,particulier
+CLI0083,Esther Mukendi,particulier
+CLI0084,Esther Bovet,particulier
+CLI0085,Aline Kabongo,particulier
+CLI0086,Jonathan Mwamba,particulier
+CLI0087,Sandrine Lutete,particulier
+CLI0088,Emmanuel Maillard,particulier
+CLI0089,Élodie Kasongo,particulier
+CLI0090,Blaise Currat,particulier
+CLI0091,Fabrice Nzuzi,particulier
+CLI0092,Jonathan Nzuzi,particulier
+CLI0093,Noëlla Favre,particulier
+CLI0094,Olivier Dubois,particulier
+CLI0095,Blaise Dubois,particulier
+CLI0096,Mireille Bemba,particulier
+CLI0097,Marie-Claire Kabongo,particulier
+CLI0098,Junior Tshibanda,particulier
+CLI0099,Aurélien Maillard,particulier
+CLI0100,Marie-Claire Bovet,particulier
+CLI0101,Marie-Claire Tshibanda,particulier
+CLI0102,Joëlle Kasereka,particulier
+CLI0103,Pascaline Bemba,particulier
+CLI0104,Junior Kabongo,particulier
+CLI0105,Cédric Bemba,particulier
+CLI0106,Thierry Nzuzi,particulier
+CLI0107,Maxime Bovet,particulier
+CLI0108,Emmanuel Bemba,particulier
+CLI0109,Emmanuel Rochat,particulier
+CLI0110,Vanessa Ilunga,particulier
+CLI0111,Fabrice Ngoyi,particulier
+CLI0112,Fabrice Rochat,particulier
+CLI0113,David Mukendi,particulier
+CLI0114,Carine Mukendi,particulier
+CLI0115,Yves Lukusa,particulier
+CLI0116,Carine Bemba,particulier
+CLI0117,Vanessa Nzuzi,particulier
+CLI0118,Jonathan Dubois,particulier
+CLI0119,Sandrine Rochat,particulier
+CLI0120,Christelle Kasongo,particulier
+CLI0121,David Bemba,particulier
+CLI0122,Joëlle Dubois,particulier
+CLI0123,Patrice Ilunga,particulier
+CLI0124,Pascaline Kasereka,particulier
+CLI0125,Jonathan Tshibanda,particulier
+CLI0126,Élodie Rochat,particulier
+CLI0127,Thierry Berthoud,particulier
+CLI0128,Laure Favre,particulier
+CLI0129,Pascaline Kalonji,particulier
+CLI0130,Christian Tshibanda,particulier
+CLI0131,Christian Kasongo,particulier
+CLI0132,David Mbuyi,particulier
+CLI0133,Fabrice Maillard,particulier
+CLI0134,Thierry Mwamba,particulier
+CLI0135,Vanessa Mbuyi,particulier
+CLI0136,Laure Mukendi,particulier
+CLI0137,Pascaline Lukusa,particulier
+CLI0138,Pascaline Mukendi,particulier
+CLI0139,Aurélien Berthoud,particulier
+CLI0140,Cédric Pittet,particulier
+CLI0141,Studio Lumière Africaine,entreprise
+CLI0142,Bilembo Communauté,entreprise
+CLI0143,Bilembo Communauté,entreprise
+CLI0144,Association Motema,entreprise
+CLI0145,Association Motema,entreprise
+CLI0146,Lémania Events,entreprise
+CLI0147,Léman Finance,entreprise
+CLI0148,Église Évangélique Renouveau,entreprise
+CLI0149,Agence Riviera Corporate,entreprise
+CLI0150,Cabinet Carouge Design Studio,entreprise
+CLI0151,Genève Partners,entreprise
+CLI0152,Nyon Tech SA,entreprise
+CLI0153,Studio Bilembo Communauté,entreprise
+CLI0154,Fondation Vaud Solutions RH,entreprise
+CLI0155,Association Église Évangélique Renouveau,entreprise
+CLI0156,Bilembo Communauté,entreprise
+CLI0157,Cabinet Fondation Espoir,entreprise
+CLI0158,Lausanne Innovation Hub,entreprise
+CLI0159,Studio Église Évangélique Renouveau,entreprise
+CLI0160,Nyon Tech SA,entreprise
+CLI0161,Vaud Solutions RH,entreprise
+CLI0162,Groupe Genève Partners,entreprise
+CLI0163,Association Lausanne Innovation Hub,entreprise
+CLI0164,Cercle Congolais de Lausanne,entreprise
+CLI0165,Cercle Congolais de Lausanne,entreprise
+CLI0166,Riviera Corporate,entreprise
+CLI0167,Riviera Corporate,entreprise
+CLI0168,Cabinet Lémania Events,entreprise
+CLI0169,Association Riviera Corporate,entreprise
+CLI0170,Genève Partners,entreprise
+CLI0171,Cabinet Riviera Corporate,entreprise
+CLI0172,Lausanne Innovation Hub,entreprise
+CLI0173,Groupe Lausanne Innovation Hub,entreprise
+CLI0174,Genève Partners,entreprise
+CLI0175,Fondation Espoir,entreprise
